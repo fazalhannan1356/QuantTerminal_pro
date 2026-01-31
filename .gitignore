@@ -1,0 +1,11 @@
+venv/
+.env
+__pycache__/
+*.csv
+*.pyc
+.streamlit/
+*.log
+.DS_Store
+*.db
+.vscode/
+.idea/
