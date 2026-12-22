@@ -1,5 +1,7 @@
 # 📈 Quant Trading Terminal
 
+[Open browser demo](https://fazal-hannan.netlify.app/quantterminal.html) · [Portfolio](https://fazal-hannan.netlify.app/)
+
 ## Browser demonstration
 
 A dependency-free, browser-native companion to the Python Streamlit application. Includes a deterministic synthetic price replay, configurable EMA crossover, next-bar fills, fees/slippage, trade log and paper-account controls. No live market data or real orders.
