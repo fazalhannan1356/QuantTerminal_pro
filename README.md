@@ -1,5 +1,11 @@
 # 📈 Quant Trading Terminal
 
+## Browser demonstration
+
+A dependency-free, browser-native companion to the Python Streamlit application. Includes a deterministic synthetic price replay, configurable EMA crossover, next-bar fills, fees/slippage, trade log and paper-account controls. No live market data or real orders.
+
+[Runnable browser source and instructions](docs/browser-demo/README.md).
+
 A professional-grade backtesting and paper trading platform for cryptocurrency trading strategies with realistic cost modeling.
 
 ## 🎯 Features
